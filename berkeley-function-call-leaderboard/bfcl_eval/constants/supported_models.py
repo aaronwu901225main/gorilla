@@ -1794,6 +1794,27 @@ SUPPORTED_MODELS.append("openai/gpt-oss-20b-checkpoint-710-merged-pythonic-gpt-5
 
 # gemma-4-12B-it (FC)
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC")
+# 5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-40-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-80-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-120-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-160-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-200-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-240-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-280-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-320-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-360-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-400-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-440-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-480-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-520-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-560-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-600-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-640-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-680-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-720-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-745-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
+
 # pythonic-gpt-5-gen-data-without-check-fix
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-40-merged-pythonic-gpt-5-gen-data-without-check-fix")
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-80-merged-pythonic-gpt-5-gen-data-without-check-fix")
