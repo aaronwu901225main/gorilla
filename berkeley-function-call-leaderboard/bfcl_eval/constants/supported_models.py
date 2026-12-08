@@ -1851,6 +1851,9 @@ SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-840-merged-5epoch-z
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-880-merged-5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6")
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-920-merged-5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6")
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-960-merged-5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-1000-merged-5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-1040-merged-5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-1045-merged-5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6")
 
 # 5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-40-merged-5epoch-zhtw-v6-no-cot-A-method-2-1-2-ver2-lr1e-6")
