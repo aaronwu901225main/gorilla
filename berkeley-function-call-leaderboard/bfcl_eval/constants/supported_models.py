@@ -1848,6 +1848,21 @@ SUPPORTED_MODELS.append("openai/gpt-oss-20b-checkpoint-800-merged-pythonic-multi
 
 # gemma-4-12B-it (FC)
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC")
+# pythonic-multi-only
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-40-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-80-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-120-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-160-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-200-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-240-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-280-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-320-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-360-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-400-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-440-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-480-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-520-merged-pythonic-multi-only")
+
 # 5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-40-merged-5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6")
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-80-merged-5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6")
