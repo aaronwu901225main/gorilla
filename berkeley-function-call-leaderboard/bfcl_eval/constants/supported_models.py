@@ -1860,7 +1860,7 @@ SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-320-merged-pythonic
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-360-merged-pythonic-multi-only")
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-400-merged-pythonic-multi-only")
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-440-merged-pythonic-multi-only")
-SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-480-merged-pythonic-multi-only")
+SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-445-merged-pythonic-multi-only")
 SUPPORTED_MODELS.append("google/gemma-4-12B-it-FC-checkpoint-520-merged-pythonic-multi-only")
 
 # 5epoch-zhtw-v6-no-cot-aug-original-no-base-lr1e-6

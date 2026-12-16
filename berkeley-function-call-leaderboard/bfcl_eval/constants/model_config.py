@@ -18846,9 +18846,9 @@ local_inference_model_map = {
             is_fc_model=True,
             underscore_to_dot=True,
         ),
-        "google/gemma-4-12B-it-FC-checkpoint-480-merged-pythonic-multi-only": ModelConfig(
-            model_name="google/gemma-4-12B-it-FC-checkpoint-480-merged-pythonic-multi-only",
-            display_name="Gemma-4-12B-it(FC) LoRA ckpt480-pythonic-multi-only",
+        "google/gemma-4-12B-it-FC-checkpoint-445-merged-pythonic-multi-only": ModelConfig(
+            model_name="google/gemma-4-12B-it-FC-checkpoint-445-merged-pythonic-multi-only",
+            display_name="Gemma-4-12B-it(FC) LoRA ckpt445-pythonic-multi-only",
             url="self",
             org="Google",
             license="gemma-terms-of-use",
